@@ -89,7 +89,7 @@ const [currentSection, setCurrentSection] = useState(0);
 
 ## Author
 
-- Frontend Mentor - [@DanKRT-Star]https://www.frontendmentor.io/profile/DanKRT-Star
+- Frontend Mentor - [@DanKRT-Star](https://www.frontendmentor.io/profile/DanKRT-Star)
 - Facebook - [Lê Mạnh Đan](https://www.facebook.com/le.manh.an.887330)
 - Gmail - [Lê Mạnh Đan](tonyle1207@gmail.com)
 - Github - [Lê Mạnh Đan](https://github.com/DanKRT-Star)
